@@ -1,7 +1,8 @@
 ---
 layout: post
-date: 2024-12-17 15:59:00-0400
+date: 2025-03-01 12:00:00 -0600
+display_date: March 2025
 inline: true
 ---
 
-DeepProfile is now available in [Nature Biomedical Engineering](https://www.nature.com/articles/s41551-024-01290-8)!
+DeepProfile appeared in the March 2025 issue of [Nature Biomedical Engineering](https://www.nature.com/articles/s41551-024-01290-8).
