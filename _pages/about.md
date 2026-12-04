@@ -21,7 +21,7 @@ social: true # includes social icons at the bottom of the page
 
 I am an Assistant Professor in the [Department of Electrical and Computer Engineering](https://eceweb.rice.edu/) at Rice University, with a joint appointment in the [Department of Computer Science](https://cs.rice.edu/). I received my PhD from the [Paul G. Allen School of Computer Science and Engineering](https://www.cs.washington.edu) at the University of Washington, where I was advised by [Su-In Lee](https://suinlee.cs.washington.edu/). Before my PhD, I earned a BS in Data Science and Big Data Technology at Yuanpei College, Peking University. Please see my [CV](https://qiuweipku.github.io/cv/) for more information.
 
-**I am recruiting a postdoc (Spring 2026), two PhD students (Fall 2026), and students at all levels for research opportunities — please reach out if you are interested, and see the details in the [lab openings](#lab-openings).**
+**I am recruiting a postdoc (Spring 2027), two PhD students (Fall 2027), and students at all levels for research opportunities — please reach out if you are interested, and see the details in the [lab openings](#lab-openings).**
 
 
 ### research focus
@@ -33,8 +33,8 @@ Our research focuses broadly on **AI for Biomedicine**, developing and applying 
 
 
 ### lab openings
-I am recruiting **one postdoctoral researcher** to start in **Spring 2026**.If you are interested, please email me your **CV** and **research statement**.  
+I am recruiting **one postdoctoral researcher** to start in **Spring 2027**. If you are interested, please email me your **CV** and **research statement**.
 
-I am also recruiting **two PhD students** to start in **Fall 2026**. Please apply through the **Rice ECE PhD** or **Rice CS PhD** program and list me as one of your *Faculty of Interest*. Feel free to email me with any questions.  
+I am also recruiting **two PhD students** to start in **Fall 2027**. Please apply through the **Rice ECE PhD** or **Rice CS PhD** program and list me as one of your *Faculty of Interest*. Feel free to email me with any questions.
 
 If you are interested in a **research opportunity** (e.g., undergraduate students, master’s students, or PhD students seeking rotations), please email me directly with your information.
