@@ -1,55 +1,78 @@
 ---
 layout: page
 title: Group
+description: Members of Aging Intelligence at Rice University
 permalink: /group/
 nav: true
 nav_order: 2
 members:
+  - name: Wei Qiu
+    image: wei-qiu.webp
+    role: Principal Investigator · Assistant Professor, Rice ECE & CS
+    lead: true
   - name: Anqi Li
+    section: PhD Students
     image: anqi-li.webp
     role: PhD student, Rice ECE
-    url: https://github.com/AnqiLi24
-    link_label: GitHub
+    url: https://anqili24.github.io/
+    link_label: Website
   - name: Jiarong Qian
+    section: PhD Students
     image: jiarong-qian.webp
     role: PhD student, Rice ECE
-    url: https://github.com/JiarongQian
-    link_label: GitHub
+    url: https://jiarongqian.github.io/JiarongQian_Page/
+    link_label: Website
   - name: Arjun Naik
+    section: PhD Students
     image: arjun-naik.webp
     role: PhD student, Rice CS
     url: https://www.linkedin.com/in/arjun-naik
     link_label: LinkedIn
   - name: Kexin (Sabrina) Geng
+    section: PhD Students
     image: kexin-geng.webp
     role: PhD student, Rice ECE
     coadvisor: Raghu Kalluri
     coadvisor_url: https://raghukalluri.com/
+    url: https://www.linkedin.com/in/kexin-sabrina-geng-4359b924b/
+    link_label: LinkedIn
   - name: Zhixuan Ge
+    section: Research Assistants
     image: zhixuan-ge.webp
     role: Research assistant
-    url: https://github.com/gezhixuan
-    link_label: GitHub
+    url: https://gezhixuan.github.io/
+    link_label: Website
   - name: Yixuan (Jay) Duan
+    section: Research Assistants
     image: yixuan-duan.webp
     role: Research assistant
-    url: https://www.linkedin.com/in/yixuan-jay-duan-b6865b376
-    link_label: LinkedIn
+    url: https://jayduan123.github.io/
+    link_label: Website
 ---
 
-<div class="row mt-4">
-  {% for member in page.members %}
-    <div class="col-12 col-sm-6 col-md-4 mb-5 text-center">
+{% assign member_groups = page.members | group_by: 'section' %}
+{% for group in member_groups %}
+  {% if group.name != blank %}
+    <h2 class="h4 mt-5">{{ group.name }}</h2>
+  {% endif %}
+  <div class="group-grid">
+  {% for member in group.items %}
+    <div class="text-center{% if member.lead %} group-lead{% endif %}">
       {% assign portrait = member.image | prepend: '/assets/img/group/' %}
-      <img src="{{ portrait | relative_url }}" alt="{{ member.name | escape }}" width="184" height="184" loading="lazy" class="img-fluid rounded">
-      <h2 class="h5 font-weight-bold mt-3 mb-1">{{ member.name | escape }}</h2>
-      <p class="small mb-1">{{ member.role }}</p>
+      <img src="{{ portrait | relative_url }}" alt="{{ member.name | escape }}" width="184" height="184" loading="lazy" class="img-fluid rounded-circle">
+      {% if member.lead %}
+        <h2 class="h5 font-weight-bold mt-3 mb-2">{{ member.name | escape }}</h2>
+      {% else %}
+        <h3 class="h5 font-weight-bold mt-3 mb-2">{{ member.name | escape }}</h3>
+      {% endif %}
+      <p class="small mb-0">{{ member.role }}</p>
       {% if member.coadvisor %}
-        <p class="small mb-1">Co-advised by Wei Qiu and <a href="{{ member.coadvisor_url }}">{{ member.coadvisor }}</a></p>
+        <p class="small mt-2 mb-0">Co-advise with <a href="{{ member.coadvisor_url }}" class="d-inline-block">{{ member.coadvisor }}</a></p>
       {% endif %}
       {% if member.url %}
-        <a href="{{ member.url }}" class="small" aria-label="{{ member.name | escape }} on {{ member.link_label }}">{{ member.link_label }}</a>
+        <p class="small mt-2 mb-0"><a href="{{ member.url }}" aria-label="{{ member.name | escape }} — {{ member.link_label }}">{{ member.link_label }}</a></p>
       {% endif %}
     </div>
   {% endfor %}
-</div>
+  </div>
+{% endfor %}

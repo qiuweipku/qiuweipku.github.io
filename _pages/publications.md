@@ -12,6 +12,10 @@ nav_order: 1
 
 <div class="publications">
 
-{% bibliography -f {{ site.scholar.bibliography }} %}
+<h2 class="bibliography" id="preprints">Preprints</h2>
+
+{% bibliography -f {{ site.scholar.bibliography }} --group_by none --query @*[abbr=arXiv] %}
+
+{% bibliography -f {{ site.scholar.bibliography }} --query @*[abbr!=arXiv] %}
 
 </div>
