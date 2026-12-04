@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 # subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
-subtitle: Wei Qiu · Assistant Professor, Rice ECE & CS
+subtitle: Assistant Professor, Rice ECE & CS
 
 profile:
   align: right
