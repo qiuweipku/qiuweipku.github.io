@@ -1,0 +1,55 @@
+---
+layout: page
+title: Group
+permalink: /group/
+nav: true
+nav_order: 2
+members:
+  - name: Anqi Li
+    image: anqi-li.webp
+    role: PhD student, Rice ECE
+    url: https://github.com/AnqiLi24
+    link_label: GitHub
+  - name: Jiarong Qian
+    image: jiarong-qian.webp
+    role: PhD student, Rice ECE
+    url: https://github.com/JiarongQian
+    link_label: GitHub
+  - name: Arjun Naik
+    image: arjun-naik.webp
+    role: PhD student, Rice CS
+    url: https://www.linkedin.com/in/arjun-naik
+    link_label: LinkedIn
+  - name: Kexin (Sabrina) Geng
+    image: kexin-geng.webp
+    role: PhD student, Rice ECE
+    coadvisor: Raghu Kalluri
+    coadvisor_url: https://raghukalluri.com/
+  - name: Zhixuan Ge
+    image: zhixuan-ge.webp
+    role: Research assistant
+    url: https://github.com/gezhixuan
+    link_label: GitHub
+  - name: Yixuan (Jay) Duan
+    image: yixuan-duan.webp
+    role: Research assistant
+    url: https://www.linkedin.com/in/yixuan-jay-duan-b6865b376
+    link_label: LinkedIn
+---
+
+<div class="row mt-4">
+  {% for member in page.members %}
+    <div class="col-12 col-sm-6 col-md-4 mb-5 text-center">
+      {% assign portrait = member.image | prepend: '/assets/img/group/' %}
+      <img src="{{ portrait | relative_url }}" alt="{{ member.name | escape }}" width="184" height="184" loading="lazy" class="img-fluid rounded">
+      <h2 class="h5 font-weight-bold mt-3 mb-1">{{ member.name | escape }}</h2>
+      <p class="small mb-1">{{ member.role }}</p>
+      {% if member.coadvisor %}
+        <p class="small mb-1">Co-advised by Wei Qiu and <a href="{{ member.coadvisor_url }}">{{ member.coadvisor }}</a></p>
+      {% endif %}
+      {% if member.url %}
+        <a href="{{ member.url }}" class="small" aria-label="{{ member.name | escape }} on {{ member.link_label }}">{{ member.link_label }}</a>
+      {% endif %}
+    </div>
+  {% endfor %}
+</div>
