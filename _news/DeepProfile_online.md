@@ -5,4 +5,4 @@ display_date: March 2025
 inline: true
 ---
 
-DeepProfile appeared in the March 2025 issue of [Nature Biomedical Engineering](https://www.nature.com/articles/s41551-024-01290-8).
+[DeepProfile](https://www.nature.com/articles/s41551-024-01290-8) appeared in the March 2025 issue of Nature Biomedical Engineering.

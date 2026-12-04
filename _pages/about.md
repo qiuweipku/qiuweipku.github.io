@@ -28,7 +28,7 @@ I am an Assistant Professor in the [Department of Electrical and Computer Engine
 At Aging Intelligence, we develop and apply **AI for Biomedicine** to tackle fundamental challenges in biology and healthcare. We focus on three areas.
 
 1. **Aging and Age-related Diseases:** Using AI to explore the mechanisms of aging and age-related diseases through multi-modality data modeling, aiming to uncover actionable biological insights and inform precision medicine.  
-2. **Foundation Models for Biomedical Data:** Leveraging foundation models to integrate diverse biomedical data modalities and address complex problems in biology and healthcare.  
+2. **Foundation Models and AI Agents for Biomedical Data:** Developing foundation models that integrate diverse biomedical data modalities and building AI agents that use these models, tools, and evidence to tackle complex problems in biology and healthcare.
 3. **Interpretable and Trustworthy Biomedical AI:** Developing explainable AI (XAI) methods to enhance the transparency, interpretability, and reliability of AI systems for biomedical research and clinical applications.  
 
 
